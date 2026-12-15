@@ -74,11 +74,11 @@ Worked on *Optimization-Driven Clustering for Industrial Intelligence*, explorin
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
-https://github.com/amitIITP07/DSA
-https://github.com/amitIITP07/Emergency-Hospital-Availability-Monitoring-System
-https://github.com/amitIITP07/Offline-Crop-Health-Advisory-Assistant
-https://github.com/amitIITP07/snapdoc_Ai
-https://github.com/amitIITP07/project_1
+1. https://github.com/amitIITP07/DSA
+2. https://github.com/amitIITP07/Emergency-Hospital-Availability-Monitoring-System
+3. https://github.com/amitIITP07/Offline-Crop-Health-Advisory-Assistant
+4. https://github.com/amitIITP07/snapdoc_Ai
+5. https://github.com/amitIITP07/project_1
 
 
 
