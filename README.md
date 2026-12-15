@@ -67,11 +67,7 @@ Worked on *Optimization-Driven Clustering for Industrial Intelligence*, explorin
 ![](https://streak-stats.demolab.com/?user=amitIITP07&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=amitIITP07&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=amitIITP07&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
 1. https://github.com/amitIITP07/DSA
@@ -79,6 +75,8 @@ Worked on *Optimization-Driven Clustering for Industrial Intelligence*, explorin
 3. https://github.com/amitIITP07/Offline-Crop-Health-Advisory-Assistant
 4. https://github.com/amitIITP07/snapdoc_Ai
 5. https://github.com/amitIITP07/project_1
+
+
 
 
 
